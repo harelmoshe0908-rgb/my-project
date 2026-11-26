@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MatchDay</string>
+    <string name="welcome_title">MatchDay</string>
+    <string name="welcome_subtitle">ברוכים הבאים לאפליקציה</string>
+    <string name="login_btn">התחברות</string>
+    <string name="register_btn">הרשמה</string>
+    <string name="login_title">התחברות למערכת</string>
+    <string name="register_title">הרשמה למערכת</string>
+    <string name="email_hint">כתובת אימייל</string>
+    <string name="password_hint">סיסמה</string>
+    <string name="name_hint">שם מלא</string>
+    <string name="submit_btn">אישור</string>
+</resources>
