@@ -4,6 +4,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -12,6 +13,7 @@ public class RegisterActivity extends AppCompatActivity {
 
     private EditText etName, etEmailReg, etPasswordReg;
     private Button btnSubmitRegister;
+    private TextView tvLoginLink;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,6 +24,7 @@ public class RegisterActivity extends AppCompatActivity {
         etEmailReg = findViewById(R.id.etEmailReg);
         etPasswordReg = findViewById(R.id.etPasswordReg);
         btnSubmitRegister = findViewById(R.id.btnSubmitRegister);
+        tvLoginLink = findViewById(R.id.tvLoginLink);
 
         btnSubmitRegister.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -35,6 +38,13 @@ public class RegisterActivity extends AppCompatActivity {
                 } else {
                     Toast.makeText(RegisterActivity.this, "הרשמה בוצעה בהצלחה", Toast.LENGTH_SHORT).show();
                 }
+            }
+        });
+
+        tvLoginLink.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
             }
         });
     }
